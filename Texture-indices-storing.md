@@ -1,0 +1,23 @@
+Texture indices are stores in a list named **texture indice**, and contain information about the #'s of where the texture raw information is stored in another list named **texture instructions**.
+
+Each block ID is linked to multiple textures, and the engine chooses witch one to use depending on the ID, on-screen size of that block, face normal and block direction. In the future, it will also consider block states (like on/off for redstone).
+
+## Texture indice formatting
+Each line of the list is linked to a block ID with it's position (#)
+
+The first letter of the line indicates the texture type (f, ...)
+
+**f** for fixed
+
+_(more types will be added)_
+
+Then, the three primary normals are declared, each one with its textures:
+
+**u** for up
+
+**d** for down
+
+**s** for side (can be x+- or z+-)
+
+Inside each 'normal', multiple textures are stored, so the engine can choose witch one to use based on the screen size of that face.
+First, the amount of textures is stated with a number, followed by x. Then, the texture #'s are stated separated by comas.
