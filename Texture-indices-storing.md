@@ -7,17 +7,21 @@ Each line of the list is linked to a block ID with it's position (#)
 
 The first letter of the line indicates the texture type (f, ...)
 
-**f** for fixed
+* **f** for fixed
 
 _(more types will be added)_
 
 Then, the three primary normals are declared, each one with its textures:
 
-**u** for up
+* **u** for up
 
-**d** for down
+* **d** for down
 
-**s** for side (can be x+- or z+-)
+* **s** for side (can be x+- or z+-)
 
 Inside each 'normal', multiple textures are stored, so the engine can choose witch one to use based on the screen size of that face.
-First, the amount of textures is stated with a number, followed by x. Then, the texture #'s are stated separated by comas.
+
+First, the amount of textures is stated with a number, followed by x. Then, the texture #'s are stated separated by comas. For example:
+* 3x1,13,46
+
+In the example, the "3" indicates that there are three available textures, and then the #'s of each textures are indicated (separated by comas).
