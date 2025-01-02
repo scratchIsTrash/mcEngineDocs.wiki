@@ -1,4 +1,4 @@
-## Texture indices are stores in a list named **texture indice**, and contain information about the #'s of where the texture raw information is stored in another list named **texture instructions**.
+Texture indices are stores in a list named **texture indice**, and contain information about the #'s of where the texture raw information is stored in another list named **texture instructions**.
 
 Each block ID is linked to multiple textures, and the engine chooses witch one to use depending on the ID, on-screen size of that block, face normal and block direction. In the future, it will also consider block states (like on/off for redstone).
 
