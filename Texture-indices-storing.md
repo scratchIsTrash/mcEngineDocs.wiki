@@ -7,7 +7,7 @@ Each line of the list is linked to a block ID with it's position (#)
 
 The first letter of the line indicates the texture type (u, t, ...)
 
-* **u** for blocks that have the same texture on all faces
+* **e** for blocks that have the same texture on all faces
 * **t** for blocks that have the same texture on the sides, and another one for top/bottom
 * **y** same as **t**, but the top/bottom textures are different
 
