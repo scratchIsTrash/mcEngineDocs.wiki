@@ -27,3 +27,14 @@ First, the amount of textures is stated with a number, followed by x. Then, the 
 * 3x,1,13,46
 
 In the example, the "3" indicates that there are three available textures, and then the #'s of each textures are indicated (starting with a ,).
+
+### Full example:
+* yu2x,1,23d1x,34s3x,56,67,89
+
+Breakdown:
+* Texture has same texture for all horizontal sides, but different ones for upper and bottom face.
+* Top face has 2 different textures, the first one will be used for distant blocks and the second one, for closer blocks.
+* Bottom face has one texture, that will be used no matter the distance to the block.
+* Side faces have 3 textures. The engine will choose the best texture depending on the on-screen size of that face.
+
+> Note that faces are independent and each one has a different on-screen size, so different textures could be used for different sides even if the faces have the same textures declared.
