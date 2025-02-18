@@ -11,6 +11,8 @@ The first letter of the line indicates the texture type (u, t, ...)
 * **t** for blocks that have the same texture on the sides, and another one for top/bottom
 * **y** same as **t**, but the top/bottom textures are different
 
+![Types](https://raw.githubusercontent.com/scratchIsTrash/mcEngineDocs/refs/heads/main/types.svg)
+
 _(more types will be added)_
 
 Then, the primary normals are declared, each one with its textures (u type goes straight to texture amount):
